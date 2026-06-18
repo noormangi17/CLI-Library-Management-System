@@ -1,0 +1,100 @@
+0, The Grapes of Wrath, John Steinbeck,1939
+1, To Kill a Mockingbird, Harper Lee,1960
+2, 1984, George Orwell,1949
+3, The Great Gatsby, F. Scott Fitzgerald,1925
+4, Moby-Dick, Herman Melville,1851
+5, One Hundred Years of Solitude, Gabriel García Márquez,1967
+6, War and Peace, Leo Tolstoy,1869
+7, Pride and Prejudice, Jane Austen,1813
+8, The Catcher in the Rye, J.D. Salinger,1951
+9, Crime and Punishment, Fyodor Dostoevsky,1866
+10, The Odyssey, Homer,800
+11, Brave New World, Aldous Huxley,1932
+12, The Brothers Karamazov, Fyodor Dostoevsky,1880
+13, Wuthering Heights, Emily Brontë,1847
+14, Frankenstein, Mary Shelley,1818
+15, The Picture of Dorian Gray, Oscar Wilde,1890
+16, The Hobbit, J.R.R. Tolkien,1937
+17, The Lord of the Rings, J.R.R. Tolkien,1954
+18, Fahrenheit 451, Ray Bradbury,1953
+19, The Divine Comedy, Dante Alighieri,1320
+20, Anna Karenina, Leo Tolstoy,1877
+21, The Old Man and the Sea, Ernest Hemingway,1952
+22, Les Misérables, Victor Hugo,1862
+23, The Shining, Stephen King,1977
+24, The Hunger Games, Suzanne Collins,2008
+25, The Road, Cormac McCarthy,2006
+26, The Book Thief, Markus Zusak,2005
+27, Beloved, Toni Morrison,1987
+28, The Kite Runner, Khaled Hosseini,2003
+29, The Chronicles of Narnia, C.S. Lewis,1950
+30, The Fault in Our Stars, John Green,2012
+31, The Girl with the Dragon Tattoo, Stieg Larsson,2005
+32, The Alchemist, Paulo Coelho,1988
+33, The Secret Garden, Frances Hodgson Burnett,1911
+34, The Outsiders, S.E. Hinton,1967
+35, Don Quixote, Miguel de Cervantes,1605
+36, A Tale of Two Cities, Charles Dickens,1859
+37, The Bell Jar, Sylvia Plath,1963
+38, Catch-22, Joseph Heller,1961
+39, The Color Purple, Alice Walker,1982
+40, The Sun Also Rises, Ernest Hemingway,1926
+41, Dracula, Bram Stoker,1897
+42, Heart of Darkness, Joseph Conrad,1899
+43, A Midsummer Night’s Dream, William Shakespeare,1595
+44, The Scarlet Letter, Nathaniel Hawthorne,1850
+45, The Iliad, Homer,800
+46, The Road to Serfdom, Friedrich Hayek,1944
+47, The Handmaid’s Tale, Margaret Atwood,1985
+48, Gone with the Wind, Margaret Mitchell,1936
+49, The Trial, Franz Kafka,1914
+50, Slaughterhouse-Five, Kurt Vonnegut,1969
+51, The Godfather, Mario Puzo,1969
+52, The War of the Worlds, H.G. Wells,1898
+53, A Clockwork Orange, Anthony Burgess,1962
+54, The Stranger, Albert Camus,1942
+55, Of Mice and Men, John Steinbeck,1937
+56, The Diary of Anne Frank, Anne Frank,1947
+57, Little Women, Louisa May Alcott,1868
+58, The Phantom of the Opera, Gaston Leroux,1910
+59, The Giver, Lois Lowry,1993
+60, The Secret History, Donna Tartt,1992
+61, The Martian, Andy Weir,2011
+62, The Wind in the Willows, Kenneth Grahame,1908
+63, The Canterbury Tales, Geoffrey Chaucer,1400
+64, The Giving Tree, Shel Silverstein,1964
+65, The Picture of Dorian Gray, Oscar Wilde,1890
+66, The Jungle, Upton Sinclair,1906
+67, The Night Circus, Erin Morgenstern,2011
+68, The Woman in White, Wilkie Collins,1859
+69, The Hound of the Baskervilles, Arthur Conan Doyle,1902
+70, Sherlock Holmes: The Complete Collection, Arthur Conan Doyle,1887
+71, The House on Mango Street, Sandra Cisneros,1984
+72, The Amazing Adventures of Kavalier & Clay, Michael Chabon,2000
+73, The Poisonwood Bible, Barbara Kingsolver,1998
+74, The Silver Linings Playbook, Matthew Quick,2008
+75, The Help, Kathryn Stockett,2009
+76, Life of Pi, Yann Martel,2001
+77, A Game of Thrones, George R.R. Martin,1996
+78, The Sword of Truth, Terry Goodkind,1994
+79, The Night Manager, John le Carré,1993
+80, Dune, Frank Herbert,1965
+81, The Water Dancer, Ta-Nehisi Coates,2019
+82, A Wrinkle in Time, Madeleine L'Engle,1962
+83, The Outsiders, S.E. Hinton,1967
+84, The Book Thief, Markus Zusak,2005
+85, The Road Less Traveled, M. Scott Peck,1978
+86, The Left Hand of Darkness, Ursula K. Le Guin,1969
+87, Brave New World, Aldous Huxley,1932
+88, The Great Divorce, C.S. Lewis,1945
+89, The Fountainhead, Ayn Rand,1943
+90, The Hitchhiker's Guide to the Galaxy, Douglas Adams,1979
+91, The Secret Life of Bees, Sue Monk Kidd,2002
+92, The Immortalists, Chloe Benjamin,2018
+93, Room, Emma Donoghue,2010
+94, The Midnight Library, Matt Haig,2020
+95, The Nightingale, Kristin Hannah,2015
+96, Eleanor Oliphant Is Completely Fine, Gail Honeyman,2017
+97, The Couple Next Door, Shari Lapena,2016
+98, The Silent Patient, Alex Michaelides,2019
+99,The Seven Husbands of Evelyn Hugo,Taylor Jenkins Reid,2017
